@@ -1,0 +1,86 @@
+[
+  {
+    "id": "L001",
+    "kategori": "Sawah",
+    "judul": "Sawah Blok A",
+    "keterangan": "Area sawah irigasi",
+    "points": [
+      {"lat": 1.1201, "lng": 104.0481},
+      {"lat": 1.1205, "lng": 104.0485},
+      {"lat": 1.1200, "lng": 104.0490},
+      {"lat": 1.1197, "lng": 104.0484}
+    ]
+  },
+  {
+    "id": "L002",
+    "kategori": "Sawit",
+    "judul": "Sawit Blok B",
+    "keterangan": "Area kebun sawit produktif",
+    "points": [
+      {"lat": 1.1211, "lng": 104.0491},
+      {"lat": 1.1215, "lng": 104.0498},
+      {"lat": 1.1209, "lng": 104.0502},
+      {"lat": 1.1206, "lng": 104.0494}
+    ]
+  },
+  {
+    "id": "L003",
+    "kategori": "Sawah",
+    "judul": "Sawah Blok C",
+    "keterangan": "Lahan sawah tadah hujan",
+    "points": [
+      {"lat": 1.1185, "lng": 104.0475},
+      {"lat": 1.1190, "lng": 104.0480},
+      {"lat": 1.1182, "lng": 104.0485},
+      {"lat": 1.1178, "lng": 104.0478}
+    ]
+  },
+  {
+    "id": "L004",
+    "kategori": "Sawit",
+    "judul": "Sawit Blok D",
+    "keterangan": "Kebun sawit muda",
+    "points": [
+      {"lat": 1.1220, "lng": 104.0505},
+      {"lat": 1.1225, "lng": 104.0512},
+      {"lat": 1.1218, "lng": 104.0518},
+      {"lat": 1.1214, "lng": 104.0509}
+    ]
+  },
+  {
+    "id": "L005",
+    "kategori": "Sawah",
+    "judul": "Sawah Blok E",
+    "keterangan": "Area pembibitan padi",
+    "points": [
+      {"lat": 1.1230, "lng": 104.0470},
+      {"lat": 1.1235, "lng": 104.0478},
+      {"lat": 1.1228, "lng": 104.0482},
+      {"lat": 1.1225, "lng": 104.0475}
+    ]
+  },
+  {
+    "id": "L006",
+    "kategori": "Sawit",
+    "judul": "Sawit Blok F",
+    "keterangan": "Lahan sawit replanting",
+    "points": [
+      {"lat": 1.1192, "lng": 104.0500},
+      {"lat": 1.1196, "lng": 104.0508},
+      {"lat": 1.1189, "lng": 104.0512},
+      {"lat": 1.1185, "lng": 104.0504}
+    ]
+  },
+  {
+    "id": "L007",
+    "kategori": "Sawah",
+    "judul": "Sawah Blok G",
+    "keterangan": "Sawah irigasi teknis",
+    "points": [
+      {"lat": 1.1165, "lng": 104.0488},
+      {"lat": 1.1170, "lng": 104.0495},
+      {"lat": 1.1162, "lng": 104.0500},
+      {"lat": 1.1158, "lng": 104.0492}
+    ]
+  }
+]
